@@ -1674,35 +1674,43 @@ MOBILE RESPONSIVENESS ↓
 @media (max-width: 768px) {
     .hero__title h1 > span {
         display: block;
+        color: #1a202c;
+
     }
     .hero__title h1 .purple--text {
         display: inline;
         font-weight: 600;
     }
-    .hero__form {
+    .hero__title p {
+        font-size: 16px;
+    }
+    .hero__form  {
         display: flex;
         flex-direction: column;
         align-items: flex-start;
-        justify-content: space-between;
         width: 100%;
-        height: 50px;
-        font-size: 14px;
-        padding: 12px 16px;
-        gap: 16px;
+        
+    }
+    .hero__form input {
+        width: 100%;
+        padding: 20px 40px;
+        box-sizing: border-box;
     }
     .hero__para p {
         font-size: 16px;
-        margin-bottom: 30px;
+        margin-top: 100px;
     }
     .hero__para img {
         margin-top: 24px;
     }
     .hero__form--button {
         width: 100%;
-        height: 50px;
-        font-size: 16px;
-        padding: 16px 24px;
-        gap: 
+        margin-top: 20px;
+        padding: 20px 32px;
+    
+    }
+    .hero-image {
+        width: 100%;
     }
     .container {
         display: flex;
@@ -1741,12 +1749,15 @@ MOBILE RESPONSIVENESS ↓
 
     .feature__title {
         font-size: 24px;
-        font-weight: 800;
+        font-weight: 700;
         align-items: center;
+        text-align: center;
         line-height: 1.6;
     }
     .feature__text p {
         font-size: 16px;
+        text-align: center;
+        margin-bottom: 4px;
     }
     .feature {
         width: 100%;
@@ -1786,9 +1797,10 @@ MOBILE RESPONSIVENESS ↓
         flex-direction: column-reverse;
     }
     .quality__content {
+        font-weight: 700;
         align-items: center;
         margin-top: 32px;
-        letter-spacing: 1.2px;
+        letter-spacing: 1.6px;
     }
     #quality .quality__description {
         width: 100%;
@@ -1797,7 +1809,8 @@ MOBILE RESPONSIVENESS ↓
     #quality .quality__description h2 {
         font-size: 30px;
         width: 100%;
-        text-align: left;
+        text-align: center;
+        margin-bottom: 8px;
         max-width: none; 
 
     }
@@ -1805,7 +1818,7 @@ MOBILE RESPONSIVENESS ↓
         font-size: 28px;
     }
     .quality__description p {
-        font-size: 14px;
+        font-size: 12px;
         text-align: center;
         margin-top: 12px;
         line-height: 2;
@@ -2037,14 +2050,14 @@ MOBILE RESPONSIVENESS ↓
 
 @media (max-width: 768px) {
     .testimonials__heading {
-        font-size: 26px;
+        font-size: 28px;
         text-align: center;
         margin-top: 20px;
         letter-spacing: 2.1px;
     }
     .testimonials__title {
         white-space: nowrap;
-        font-size: 26px;
+        font-size: 30px;
         text-align: center;
         
     }
